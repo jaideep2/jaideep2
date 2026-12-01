@@ -2,5 +2,5 @@
 
 - 💬 "If its to be, it is upto me" 
 - 💬 "To bake a cake first you have to invent the universe"
-- 💬 "I have great confidence in you, hope that makes two of us"
+- 💬 "Having a bad plan is better than having no plan"
 - 💬 "Good artists make, great artists steal, and the greatest ones invent"
